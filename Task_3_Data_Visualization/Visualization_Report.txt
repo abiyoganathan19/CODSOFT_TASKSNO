@@ -1,0 +1,50 @@
+
+## TASK 3 – DATA VISUALIZATION
+
+### 1. Project Overview
+The objective of this project is to represent sales data through meaningful visualizations using Python libraries. The Sample Superstore dataset was used to understand sales performance and business patterns.
+
+### 2. Tools and Technologies
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- VS Code
+
+### 3. Dataset Information
+- Dataset: Sample Superstore
+- Total Records: 9,977
+- Total Columns: 13
+
+### 4. Visualizations Created
+
+**1. Bar Chart – Sales by Category**
+
+This chart compares total sales across Furniture, Office Supplies and Technology. Technology recorded the highest sales.
+
+**2. Line Chart – Sales by Region**
+
+This chart compares sales performance across different regions. The West region recorded the highest sales.
+
+**3. Pie Chart – Sales Distribution**
+
+This chart represents the percentage contribution of each product category to total sales.
+
+**4. Histogram – Sales Distribution**
+
+This chart displays the distribution and frequency of sales values.
+
+**5. Scatter Plot – Sales vs Profit**
+
+This chart shows the relationship between sales and profit and helps identify different sales and profit patterns.
+
+### 5. Key Findings
+- Technology generated the highest sales.
+- West was the highest-performing region.
+- Total sales were 2,296,195.59.
+- Total profit was 286,241.42.
+- The scatter plot helps examine the relationship between sales and profit.
+
+### 6. Conclusion
+The project successfully created five different visualizations using Matplotlib and Seaborn. These charts make sales information easier to understand and help identify important business patterns.
+

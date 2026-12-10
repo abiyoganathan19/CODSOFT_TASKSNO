@@ -1,0 +1,52 @@
+# CODSOFT DATA ANALYTICS INTERNSHIP
+
+## TASK 2 – EXPLORATORY DATA ANALYSIS (EDA)
+
+### 1. Project Overview
+This project focuses on analyzing the Sample Superstore dataset using Python and Pandas. The main objective is to understand sales performance, profit, customer segments, product categories and regional performance.
+
+### 2. Tools and Technologies
+- Python
+- Pandas
+- NumPy
+- VS Code
+
+### 3. Dataset Information
+- Dataset: Sample Superstore
+- Total Records: 9,977
+- Total Columns: 13
+
+### 4. Business Summary
+- Total Sales: 2,296,195.59
+- Total Profit: 286,241.42
+- Average Sales: 230.15
+- Total Records: 9,977
+
+### 5. Category Analysis
+The Technology category generated the highest sales among the three product categories.
+
+### 6. Regional Analysis
+The West region recorded the highest sales, followed by East, Central and South.
+
+### 7. Customer Segment Analysis
+Customer segments were analyzed to understand their contribution to overall sales.
+
+### 8. Outlier Detection
+The Interquartile Range (IQR) method was used to identify unusual sales values.
+
+### 9. Conclusion
+The analysis helped identify important sales trends, profitable categories and regional performance. These findings can support better business decisions and improve sales strategies.
+
+# 10. Key Findings
+
+- Technology generated the highest sales of 836,154.03.
+- West region recorded the highest sales of 725,255.64.
+- Consumer segment contributed the highest sales of 1,160,833 approximately.
+- New York City recorded the highest city sales of 256,319.04.
+- Phones generated the highest sub-category sales of 330,007.05.
+- Technology generated the highest category profit of 145,454.95.
+- 1,167 potential sales outliers were detected using the IQR method.
+
+# 11. Final Conclusion
+
+The Exploratory Data Analysis successfully identified important patterns in the Sample Superstore dataset. The analysis highlighted the best-performing category, region, customer segment, city and product sub-category. These findings can help businesses understand sales performance and make better decisions.
